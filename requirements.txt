@@ -32,7 +32,7 @@ kiwipiepy  # for BM25 Korean tokenizer
 llmlingua # for longllmlingua
 
 ### LlamaIndex ###
-llama-index>=0.10.1
+llama-index>=0.14.16
 llama-index-core>=0.10.1
 # Embeddings
 llama-index-embeddings-openai
