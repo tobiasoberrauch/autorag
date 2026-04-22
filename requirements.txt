@@ -33,7 +33,7 @@ llmlingua # for longllmlingua
 
 ### LlamaIndex ###
 llama-index>=0.10.1
-llama-index-core>=0.10.1
+llama-index-core>=0.14.16
 # Embeddings
 llama-index-embeddings-openai
 llama-index-embeddings-huggingface
